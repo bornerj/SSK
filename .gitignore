@@ -1,0 +1,36 @@
+# Node
+node_modules/
+
+# Build
+dist/
+build/
+.next/
+out/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+*.log
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated outputs
+/OUTPUT/*.tmp
+/OUTPUT/*.cache
+
+# Temporary sessions
+SESSION_TEMP/

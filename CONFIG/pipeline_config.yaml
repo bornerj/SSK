@@ -1,0 +1,35 @@
+# ==========================================
+# SDD PIPELINE CONFIGURATION
+# ==========================================
+
+# OUTPUT MODES:
+#
+# HUMAN_READABLE
+# - Markdown
+# - Tables
+# - Human review
+# - Best for validation and auditing
+#
+# MACHINE_READABLE
+# - JSON only
+# - Deterministic parsing
+# - Best for automation and codegen
+#
+# HYBRID
+# - Markdown explanations
+# - Tables like JSON structured blocks
+# - Best balance between humans and automation
+
+output_mode: HUMAN_READABLE
+structured_data_format: MARKDOWN_TABLE
+# ------------------------------------------
+
+schema_version: "1.0"
+
+# Supported:
+# - pt-BR
+# - en-US
+# - es-ES
+language: pt-BR
+
+# ==========================================
